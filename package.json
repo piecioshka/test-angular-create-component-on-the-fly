@@ -6,7 +6,10 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "test:ci": "ng test --watch false --browsers ChromeHeadless",
+    "predeploy": "ng build --optimization --base-href=/test-angular-create-component-on-the-fly/",
+    "deploy": "cross-env NODE_DEBUG=gh-pages gh-pages -d dist/test-angular-create-component-on-the-fly/"
   },
   "private": true,
   "dependencies": {
@@ -28,6 +31,8 @@
     "@angular/compiler-cli": "^14.0.0",
     "@angular/elements": "^14.0.0",
     "@types/jasmine": "~4.0.0",
+    "cross-env": "^7.0.3",
+    "gh-pages": "^4.0.0",
     "jasmine-core": "~4.1.0",
     "karma": "~6.3.0",
     "karma-chrome-launcher": "~3.1.0",
