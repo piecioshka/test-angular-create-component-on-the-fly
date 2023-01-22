@@ -2,7 +2,7 @@
 
 📒 Testing Angular components which we can create on the fly
 
-## Demo 🎉
+## Preview 🎉
 
 <https://piecioshka.github.io/test-angular-create-component-on-the-fly/>
 
